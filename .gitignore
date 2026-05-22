@@ -1,0 +1,22 @@
+# Environment and Secrets
+venv/
+.env
+.env.example
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows / OS
+Thumbs.db
+desktop.ini
+
+# App Specific
+settings.json
